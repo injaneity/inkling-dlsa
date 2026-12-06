@@ -135,6 +135,27 @@ modal run scripts/bench_scaling.py        # 32K -> 1M 8-pass FlashAttention scal
 
 Raw per-sample JSON logs are stored in [`results/paper_eval_results.json`](results/paper_eval_results.json) and [`results/gen_check_results.json`](results/gen_check_results.json).
 
+## Credits & References
+
+This work builds directly on open research and implementations from:
+
+- **Latent Sparse Attention (D-LSA)** by Ales Kubicek, Andrea Caciolai, Liangzu Peng, Sukrit Sumant, Benjamin Hoover, Fraser Greenlee, Ruairidh M. Battleday, Radim Urban, Torsten Hoefler, and James C. R. Whittington (Prefrontal AI & ETH Zurich): [`Prefrontal-AI/latent-sparse-attention`](https://github.com/Prefrontal-AI/latent-sparse-attention) · [arXiv:2610.42147](https://arxiv.org/abs/2610.42147)
+- **Subquadratic Sparse Attention (SSA)** (`SubQ-1.1-Small`, Subquadratic AI): [SubQ-1.1-Small Technical Report](https://subq.ai/subq-1-1-small-technical-report)
+- **Base Model:** [`thinkingmachines/Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini) by Thinking Machines Lab (Apache 2.0)
+- **Datasets & Benchmarks:** [`HuggingFaceFW/fineweb-edu`](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu), [`RMT-team/babilong`](https://huggingface.co/datasets/RMT-team/babilong), [`zai-org/LongBench-v2`](https://huggingface.co/datasets/zai-org/LongBench-v2), and [NVIDIA RULER](https://github.com/NVIDIA/RULER)
+
+```bibtex
+@misc{kubicek2026latentsparseattentionsubquadratic,
+  title={Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention},
+  author={Ales Kubicek and Andrea Caciolai and Liangzu Peng and Sukrit Sumant and Benjamin Hoover and Fraser Greenlee and Ruairidh M. Battleday and Radim Urban and Torsten Hoefler and James C. R. Whittington},
+  year={2026},
+  eprint={2610.42147},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2610.42147},
+}
+```
+
 ## License
 
 Apache 2.0.
