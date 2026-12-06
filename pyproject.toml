@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inkling-dlsa"
+version = "0.1.0"
+description = "Open-source Subquadratic Sparse Attention (D-LSA) and 4.2 MB distilled router for frozen thinkingmachines/Inkling-2-Mini"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.6.0",
+    "triton>=3.2.0",
+    "safetensors>=0.4.3",
+    "huggingface_hub>=0.24.0",
+    "transformers>=4.49.0",
+]
+
+[project.optional-dependencies]
+eval = [
+    "datasets>=3.0.0",
+    "numpy>=1.26.0",
+    "modal>=0.73.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["inkling_dlsa*"]
